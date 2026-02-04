@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "WebApplication(part1)/1.0.0": {
+        "runtime": {
+          "WebApplication(part1).dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WebApplication(part1)/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

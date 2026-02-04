@@ -1,0 +1,38 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model WebApplication_part1_.Models.Contact
+@{
+    ViewData["Title"] = "Add Contact";
+}
+
+<h2>Add new contact</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create">
+            <div class="mb-3">
+                <label asp-for="Name" class="form-label"></label>
+                <input asp-for="Name" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label asp-for="MobilePhone" class="form-label"></label>
+                <input asp-for="MobilePhone" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label asp-for="AlternativeMobilePhone" class="form-label"></label>
+                <input asp-for="AlternativeMobilePhone" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label asp-for="Email" class="form-label"></label>
+                <input asp-for="Email" type="email" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label asp-for="Description" class="form-label"></label>
+                <textarea asp-for="Description" class="form-control"></textarea>
+            </div>
+            <button type="submit" class="btn btn-success">Зберегти</button>
+            <a asp-action="Index" class="btn btn-secondary">Назад</a>
+        </form>
+    </div>
+</div>
